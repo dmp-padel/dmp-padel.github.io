@@ -9,21 +9,39 @@
   "clasificacion": [
    {
     "equipo": "DMP",
-    "pj": 5,
-    "pg": 5,
+    "pj": 6,
+    "pg": 6,
     "pp": 0,
-    "sf": 48,
-    "sc": 7,
-    "pts": 56
+    "sf": 56,
+    "sc": 10,
+    "pts": 66
+   },
+   {
+    "equipo": "Torresolo IKEA MENDI",
+    "pj": 6,
+    "pg": 4,
+    "pp": 2,
+    "sf": 46,
+    "sc": 21,
+    "pts": 51
    },
    {
     "equipo": "PadelBai ColónMetal",
-    "pj": 5,
+    "pj": 6,
     "pg": 5,
-    "pp": 0,
-    "sf": 44,
-    "sc": 10,
-    "pts": 47
+    "pp": 1,
+    "sf": 47,
+    "sc": 18,
+    "pts": 49
+   },
+   {
+    "equipo": "CT Begoñalde - Molinillos",
+    "pj": 6,
+    "pg": 4,
+    "pp": 2,
+    "sf": 36,
+    "sc": 29,
+    "pts": 43
    },
    {
     "equipo": "Picamos B",
@@ -33,24 +51,6 @@
     "sf": 39,
     "sc": 17,
     "pts": 42
-   },
-   {
-    "equipo": "Torresolo IKEA MENDI",
-    "pj": 5,
-    "pg": 3,
-    "pp": 2,
-    "sf": 38,
-    "sc": 18,
-    "pts": 42
-   },
-   {
-    "equipo": "CT Begoñalde - Molinillos",
-    "pj": 5,
-    "pg": 4,
-    "pp": 1,
-    "sf": 33,
-    "sc": 21,
-    "pts": 40
    },
    {
     "equipo": "AUSARTA Pic Quinta New",
@@ -291,9 +291,35 @@
     "rival": "PadelBai ColónMetal",
     "lugar": "Local",
     "sede": "BamVolea PIC",
-    "dmp": "",
-    "riv": "",
-    "parejas": []
+    "dmp": 10,
+    "riv": 2,
+    "parejas": [
+     {
+      "dmp": "Juan Maria Saez - Mikel Arizaga",
+      "sets": "4-6 7-5 7-6",
+      "g": 1
+     },
+     {
+      "dmp": "Erik Martinez - Mikel Osorio",
+      "sets": "6-4 6-4",
+      "g": 1
+     },
+     {
+      "dmp": "Iker Aguirre - Santos Ladra",
+      "sets": "6-2 6-3",
+      "g": 1
+     },
+     {
+      "dmp": "Asier Orbe - Mikel Reigada",
+      "sets": "6-3 6-4",
+      "g": 1
+     },
+     {
+      "dmp": "Mikel Fernandez - Pablo Calzado",
+      "sets": "2-6 2-6",
+      "g": 0
+     }
+    ]
    },
    {
     "j": 7,
@@ -431,9 +457,9 @@
   "jugadores": [
    {
     "nombre": "Santos Ladra",
-    "pj": 5,
-    "pg": 5,
-    "sg": 10,
+    "pj": 6,
+    "pg": 6,
+    "sg": 12,
     "sp": 0,
     "cpj": 3,
     "cpg": 2,
@@ -453,9 +479,9 @@
    },
    {
     "nombre": "Erik Martinez",
-    "pj": 4,
-    "pg": 4,
-    "sg": 8,
+    "pj": 5,
+    "pg": 5,
+    "sg": 10,
     "sp": 1,
     "cpj": 3,
     "cpg": 3,
@@ -475,10 +501,10 @@
    },
    {
     "nombre": "Mikel Arizaga",
-    "pj": 1,
-    "pg": 0,
-    "sg": 1,
-    "sp": 2,
+    "pj": 2,
+    "pg": 1,
+    "sg": 3,
+    "sp": 3,
     "cpj": 1,
     "cpg": 1,
     "csg": 2,
@@ -486,9 +512,9 @@
    },
    {
     "nombre": "Mikel Reigada",
-    "pj": 2,
-    "pg": 1,
-    "sg": 3,
+    "pj": 3,
+    "pg": 2,
+    "sg": 5,
     "sp": 2,
     "cpj": 2,
     "cpg": 1,
@@ -497,9 +523,9 @@
    },
    {
     "nombre": "Mikel Osorio",
-    "pj": 5,
-    "pg": 4,
-    "sg": 9,
+    "pj": 6,
+    "pg": 5,
+    "sg": 11,
     "sp": 3,
     "cpj": 1,
     "cpg": 1,
@@ -519,10 +545,10 @@
    },
    {
     "nombre": "Mikel Fernandez",
-    "pj": 1,
+    "pj": 2,
     "pg": 1,
     "sg": 2,
-    "sp": 1,
+    "sp": 3,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -607,9 +633,9 @@
    },
    {
     "nombre": "Asier Orbe",
-    "pj": 3,
-    "pg": 3,
-    "sg": 6,
+    "pj": 4,
+    "pg": 4,
+    "sg": 8,
     "sp": 1,
     "cpj": 1,
     "cpg": 1,
@@ -618,10 +644,10 @@
    },
    {
     "nombre": "Pablo Calzado",
-    "pj": 1,
+    "pj": 2,
     "pg": 1,
     "sg": 2,
-    "sp": 0,
+    "sp": 2,
     "cpj": 1,
     "cpg": 1,
     "csg": 2,
@@ -640,10 +666,10 @@
    },
    {
     "nombre": "Juan Maria Saez",
-    "pj": 2,
-    "pg": 2,
-    "sg": 4,
-    "sp": 0,
+    "pj": 3,
+    "pg": 3,
+    "sg": 6,
+    "sp": 1,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -651,9 +677,9 @@
    },
    {
     "nombre": "Iker Aguirre",
-    "pj": 1,
-    "pg": 1,
-    "sg": 2,
+    "pj": 2,
+    "pg": 2,
+    "sg": 4,
     "sp": 0,
     "cpj": 1,
     "cpg": 1,
