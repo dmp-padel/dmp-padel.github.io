@@ -17,6 +17,15 @@
     "pts": 66
    },
    {
+    "equipo": "PadelBai ColónMetal",
+    "pj": 7,
+    "pg": 6,
+    "pp": 1,
+    "sf": 56,
+    "sc": 20,
+    "pts": 59
+   },
+   {
     "equipo": "Picamos B",
     "pj": 6,
     "pg": 4,
@@ -33,15 +42,6 @@
     "sf": 46,
     "sc": 21,
     "pts": 51
-   },
-   {
-    "equipo": "PadelBai ColónMetal",
-    "pj": 6,
-    "pg": 5,
-    "pp": 1,
-    "sf": 47,
-    "sc": 18,
-    "pts": 49
    },
    {
     "equipo": "CT Begoñalde - Molinillos",
@@ -72,12 +72,12 @@
    },
    {
     "equipo": "Laukariz Volea",
-    "pj": 6,
+    "pj": 7,
     "pg": 2,
-    "pp": 4,
-    "sf": 16,
-    "sc": 47,
-    "pts": 19
+    "pp": 5,
+    "sf": 18,
+    "sc": 56,
+    "pts": 21
    },
    {
     "equipo": "TORRESOLO ONDIZ",
@@ -335,7 +335,7 @@
    {
     "j": 8,
     "fecha": "2026-12-27",
-    "hora": "",
+    "hora": "18:00",
     "rival": "CT Begoñalde - Molinillos",
     "lugar": "Local",
     "sede": "BamVolea PIC",
