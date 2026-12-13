@@ -206,7 +206,8 @@ def procesar_copa(c, encuentros, jugadores):
                 continue
             lista.append(p)
             previo = firma
-        factor = repes if repes > 1 and lista and (len(m.get("partidos") or []) == len(lista) * repes) else 1
+        total = len(m.get("partidos") or [])
+        factor = total // len(lista) if lista and total > len(lista) and total % len(lista) == 0 else 1
         for p in lista:
             mia, suya = (p["local"], p["visitante"]) if local else (p["visitante"], p["local"])
             sg = sp = 0
