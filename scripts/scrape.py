@@ -86,7 +86,7 @@ def sumar_jugadores(jugadores, mia, gano, sg, sp, pref=""):
     """Suma a cada jugador de la pareja un partido. pref="" liga, "c" copa."""
     for n in mia.split(" - "):
         n = nombre_bonito(n)
-        if not n:
+        if not re.search(r"[^\W\d_]", n):  # sin letras (p. ej. "-" en actas incompletas): no es un jugador
             continue
         s = jugadores.setdefault(n.upper(), {"nombre": n, "pj": 0, "pg": 0, "sg": 0, "sp": 0, "cpj": 0, "cpg": 0, "csg": 0, "csp": 0})
         s[pref + "pj"] += 1
@@ -197,7 +197,17 @@ def procesar_copa(c, encuentros, jugadores):
         d, mo, y = (fh[0].split("/") + ["", "", ""])[:3] if fh else ("", "", "")
         hora = fh[1] if len(fh) > 1 and fh[1] != "00:00" else ""
         parejas = []
+        # Algunas actas de la Federación repiten cada partido varias veces seguidas: se quedan una vez
+        lista, previo, repes = [], None, 1
         for p in m.get("partidos") or []:
+            firma = json.dumps([p.get("local"), p.get("visitante"), p.get("sets")], sort_keys=True)
+            if firma == previo:
+                repes += 1
+                continue
+            lista.append(p)
+            previo = firma
+        factor = repes if repes > 1 and lista and (len(m.get("partidos") or []) == len(lista) * repes) else 1
+        for p in lista:
             mia, suya = (p["local"], p["visitante"]) if local else (p["visitante"], p["local"])
             sg = sp = 0
             sets = []
@@ -215,9 +225,12 @@ def procesar_copa(c, encuentros, jugadores):
                 continue
             gano = 1 if sg > sp else 0
             sumar_jugadores(jugadores, mia, gano, sg, sp, "c")
-            parejas.append({"dmp": nombre_bonito(mia), "sets": " ".join(sets), "g": gano})  # sin nombres de rivales (protección de datos)
+            nombre = nombre_bonito(mia) if re.search(r"[^\W\d_]", mia or "") else f"Pareja {len(parejas) + 1}"
+            parejas.append({"dmp": nombre, "sets": " ".join(sets), "g": gano})  # sin nombres de rivales (protección de datos)
         rl, rv = str(m.get("resLocal", "")).strip(), str(m.get("resVisitante", "")).strip()
         jugado = bool(parejas) and rl.isdigit() and rv.isdigit()
+        if jugado and factor > 1 and int(rl) % factor == 0 and int(rv) % factor == 0:
+            rl, rv = str(int(rl) // factor), str(int(rv) // factor)  # marcador inflado por la repetición
         partidos.append({
             "ronda": m.get("ronda", ""),
             "fecha": f"{y}-{mo}-{d}" if y else "",
