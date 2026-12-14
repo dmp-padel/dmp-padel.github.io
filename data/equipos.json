@@ -62,6 +62,15 @@
     "pts": 38
    },
    {
+    "equipo": "TORRESOLO ONDIZ",
+    "pj": 7,
+    "pg": 1,
+    "pp": 6,
+    "sf": 23,
+    "sc": 54,
+    "pts": 23
+   },
+   {
     "equipo": "BTC SUSHI ARTIST",
     "pj": 6,
     "pg": 2,
@@ -80,22 +89,13 @@
     "pts": 21
    },
    {
-    "equipo": "TORRESOLO ONDIZ",
-    "pj": 6,
-    "pg": 0,
-    "pp": 6,
-    "sf": 14,
-    "sc": 51,
-    "pts": 13
-   },
-   {
     "equipo": "Getxo Pádel TZ",
-    "pj": 6,
+    "pj": 7,
     "pg": 0,
-    "pp": 6,
-    "sf": 10,
-    "sc": 56,
-    "pts": 5
+    "pp": 7,
+    "sf": 13,
+    "sc": 65,
+    "pts": 7
    }
   ],
   "partidos": [
@@ -1425,6 +1425,15 @@
     "pts": 36
    },
    {
+    "equipo": "Biwak + Lobbers",
+    "pj": 7,
+    "pg": 4,
+    "pp": 3,
+    "sf": 26,
+    "sc": 20,
+    "pts": 33
+   },
+   {
     "equipo": "DMP Valkyrias PIC",
     "pj": 6,
     "pg": 4,
@@ -1441,15 +1450,6 @@
     "sf": 25,
     "sc": 17,
     "pts": 29
-   },
-   {
-    "equipo": "Biwak + Lobbers",
-    "pj": 6,
-    "pg": 3,
-    "pp": 3,
-    "sf": 22,
-    "sc": 18,
-    "pts": 28
    },
    {
     "equipo": "CT BEGOÑALDE 6F",
@@ -1471,12 +1471,12 @@
    },
    {
     "equipo": "Laukariz x4",
-    "pj": 6,
+    "pj": 7,
     "pg": 2,
-    "pp": 4,
-    "sf": 15,
-    "sc": 26,
-    "pts": 16
+    "pp": 5,
+    "sf": 17,
+    "sc": 30,
+    "pts": 19
    },
    {
     "equipo": "SEMINARIO PADEL CLUB DERIO F6-1",
