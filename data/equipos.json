@@ -8,6 +8,15 @@
   "fuente": "https://www.bizkaiapadel.com/Home/JornadaLiga/34?fase=60&grupoId=55&jornada=1",
   "clasificacion": [
    {
+    "equipo": "PadelBai ColónMetal",
+    "pj": 8,
+    "pg": 7,
+    "pp": 1,
+    "sf": 66,
+    "sc": 20,
+    "pts": 71
+   },
+   {
     "equipo": "DMP",
     "pj": 6,
     "pg": 6,
@@ -15,15 +24,6 @@
     "sf": 56,
     "sc": 10,
     "pts": 66
-   },
-   {
-    "equipo": "PadelBai ColónMetal",
-    "pj": 7,
-    "pg": 6,
-    "pp": 1,
-    "sf": 56,
-    "sc": 20,
-    "pts": 59
    },
    {
     "equipo": "Picamos B",
@@ -90,11 +90,11 @@
    },
    {
     "equipo": "Getxo Pádel TZ",
-    "pj": 7,
+    "pj": 8,
     "pg": 0,
-    "pp": 7,
+    "pp": 8,
     "sf": 13,
-    "sc": 65,
+    "sc": 75,
     "pts": 7
    }
   ],
@@ -919,31 +919,31 @@
     "pts": 45
    },
    {
-    "equipo": "Leioa Pádel Club",
-    "pj": 6,
-    "pg": 4,
+    "equipo": "DMP Academy",
+    "pj": 7,
+    "pg": 5,
     "pp": 2,
-    "sf": 29,
-    "sc": 10,
-    "pts": 35
+    "sf": 28,
+    "sc": 20,
+    "pts": 38
    },
    {
-    "equipo": "DMP Academy",
-    "pj": 6,
+    "equipo": "Leioa Pádel Club",
+    "pj": 7,
     "pg": 4,
-    "pp": 2,
-    "sf": 22,
-    "sc": 20,
-    "pts": 30
+    "pp": 3,
+    "sf": 31,
+    "sc": 14,
+    "pts": 38
    },
    {
     "equipo": "PADELZALEAK PADELKO 6M1",
-    "pj": 6,
-    "pg": 4,
+    "pj": 7,
+    "pg": 5,
     "pp": 2,
-    "sf": 23,
-    "sc": 15,
-    "pts": 29
+    "sf": 27,
+    "sc": 17,
+    "pts": 34
    },
    {
     "equipo": "6 ENKARTERRI PADEL KLUBA",
@@ -974,11 +974,11 @@
    },
    {
     "equipo": "SEMINARIO PADEL CLUB DERIO M6",
-    "pj": 6,
+    "pj": 7,
     "pg": 0,
-    "pp": 6,
+    "pp": 7,
     "sf": 5,
-    "sc": 33,
+    "sc": 39,
     "pts": 5
    }
   ],
@@ -1152,9 +1152,25 @@
     "rival": "SEMINARIO PADEL CLUB DERIO M6",
     "lugar": "Local",
     "sede": "BamVolea PIC",
-    "dmp": "",
-    "riv": "",
-    "parejas": []
+    "dmp": 8,
+    "riv": 0,
+    "parejas": [
+     {
+      "dmp": "Borja Arrieta - David Gonzalez",
+      "sets": "6-1 6-3",
+      "g": 1
+     },
+     {
+      "dmp": "Jorge Negro - Unai Caballero",
+      "sets": "6-1 6-0",
+      "g": 1
+     },
+     {
+      "dmp": "Lander Mateos - Roberto Hernando",
+      "sets": "6-3 6-1",
+      "g": 1
+     }
+    ]
    }
   ],
   "jugadores": [
@@ -1171,9 +1187,9 @@
    },
    {
     "nombre": "David Gonzalez",
-    "pj": 3,
-    "pg": 3,
-    "sg": 6,
+    "pj": 4,
+    "pg": 4,
+    "sg": 8,
     "sp": 3,
     "cpj": 1,
     "cpg": 0,
@@ -1193,9 +1209,9 @@
    },
    {
     "nombre": "Roberto Hernando",
-    "pj": 1,
-    "pg": 1,
-    "sg": 2,
+    "pj": 2,
+    "pg": 2,
+    "sg": 4,
     "sp": 1,
     "cpj": 0,
     "cpg": 0,
@@ -1204,9 +1220,9 @@
    },
    {
     "nombre": "Unai Caballero",
-    "pj": 3,
-    "pg": 2,
-    "sg": 4,
+    "pj": 4,
+    "pg": 3,
+    "sg": 6,
     "sp": 3,
     "cpj": 1,
     "cpg": 0,
@@ -1259,9 +1275,9 @@
    },
    {
     "nombre": "Lander Mateos",
-    "pj": 1,
-    "pg": 1,
-    "sg": 2,
+    "pj": 2,
+    "pg": 2,
+    "sg": 4,
     "sp": 0,
     "cpj": 0,
     "cpg": 0,
@@ -1292,9 +1308,9 @@
    },
    {
     "nombre": "Jorge Negro",
-    "pj": 3,
-    "pg": 1,
-    "sg": 2,
+    "pj": 4,
+    "pg": 2,
+    "sg": 4,
     "sp": 4,
     "cpj": 1,
     "cpg": 1,
@@ -1314,9 +1330,9 @@
    },
    {
     "nombre": "Borja Arrieta",
-    "pj": 3,
-    "pg": 2,
-    "sg": 4,
+    "pj": 4,
+    "pg": 3,
+    "sg": 6,
     "sp": 4,
     "cpj": 2,
     "cpg": 2,
