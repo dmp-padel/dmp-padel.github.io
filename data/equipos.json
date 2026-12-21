@@ -8,6 +8,15 @@
   "fuente": "https://www.bizkaiapadel.com/Home/JornadaLiga/34?fase=60&grupoId=55&jornada=1",
   "clasificacion": [
    {
+    "equipo": "DMP",
+    "pj": 7,
+    "pg": 7,
+    "pp": 0,
+    "sf": 64,
+    "sc": 14,
+    "pts": 74
+   },
+   {
     "equipo": "PadelBai ColónMetal",
     "pj": 8,
     "pg": 7,
@@ -17,13 +26,13 @@
     "pts": 71
    },
    {
-    "equipo": "DMP",
-    "pj": 6,
-    "pg": 6,
-    "pp": 0,
-    "sf": 56,
-    "sc": 10,
-    "pts": 66
+    "equipo": "Picamos B",
+    "pj": 7,
+    "pg": 5,
+    "pp": 2,
+    "sf": 57,
+    "sc": 20,
+    "pts": 63
    },
    {
     "equipo": "Torresolo IKEA MENDI",
@@ -35,22 +44,13 @@
     "pts": 63
    },
    {
-    "equipo": "Picamos B",
-    "pj": 6,
-    "pg": 4,
-    "pp": 2,
-    "sf": 49,
-    "sc": 17,
-    "pts": 54
-   },
-   {
     "equipo": "CT Begoñalde - Molinillos",
-    "pj": 6,
+    "pj": 7,
     "pg": 4,
-    "pp": 2,
-    "sf": 36,
-    "sc": 29,
-    "pts": 43
+    "pp": 3,
+    "sf": 39,
+    "sc": 37,
+    "pts": 46
    },
    {
     "equipo": "AUSARTA Pic Quinta New",
@@ -71,6 +71,15 @@
     "pts": 30
    },
    {
+    "equipo": "TORRESOLO ONDIZ",
+    "pj": 8,
+    "pg": 1,
+    "pp": 7,
+    "sf": 27,
+    "sc": 62,
+    "pts": 27
+   },
+   {
     "equipo": "Laukariz Volea",
     "pj": 8,
     "pg": 2,
@@ -78,15 +87,6 @@
     "sf": 20,
     "sc": 65,
     "pts": 24
-   },
-   {
-    "equipo": "TORRESOLO ONDIZ",
-    "pj": 7,
-    "pg": 1,
-    "pp": 6,
-    "sf": 23,
-    "sc": 54,
-    "pts": 23
    },
    {
     "equipo": "Getxo Pádel TZ",
@@ -328,9 +328,35 @@
     "rival": "TORRESOLO ONDIZ",
     "lugar": "Visitante",
     "sede": "Torresolo",
-    "dmp": "",
-    "riv": "",
-    "parejas": []
+    "dmp": 8,
+    "riv": 4,
+    "parejas": [
+     {
+      "dmp": "Iñigo Setien - Juan Maria Saez",
+      "sets": "7-5 6-4",
+      "g": 1
+     },
+     {
+      "dmp": "Erik Martinez - Iker Aguirre",
+      "sets": "6-3 6-4",
+      "g": 1
+     },
+     {
+      "dmp": "Bruno Calderon - Jonatan Jimenez",
+      "sets": "3-6 6-3 2-6",
+      "g": 0
+     },
+     {
+      "dmp": "Gorka Ayala - Pablo Garcia De Pereda",
+      "sets": "6-4 6-0",
+      "g": 1
+     },
+     {
+      "dmp": "Jorge Marcos - Mikel Fernandez",
+      "sets": "4-6 7-6 5-7",
+      "g": 0
+     }
+    ]
    },
    {
     "j": 8,
@@ -468,9 +494,9 @@
    },
    {
     "nombre": "Iñigo Setien",
-    "pj": 3,
-    "pg": 3,
-    "sg": 6,
+    "pj": 4,
+    "pg": 4,
+    "sg": 8,
     "sp": 0,
     "cpj": 4,
     "cpg": 4,
@@ -479,9 +505,9 @@
    },
    {
     "nombre": "Erik Martinez",
-    "pj": 5,
-    "pg": 5,
-    "sg": 10,
+    "pj": 6,
+    "pg": 6,
+    "sg": 12,
     "sp": 1,
     "cpj": 5,
     "cpg": 5,
@@ -545,10 +571,10 @@
    },
    {
     "nombre": "Mikel Fernandez",
-    "pj": 2,
+    "pj": 3,
     "pg": 1,
-    "sg": 2,
-    "sp": 3,
+    "sg": 3,
+    "sp": 5,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -556,10 +582,10 @@
    },
    {
     "nombre": "Jonatan Jimenez",
-    "pj": 2,
+    "pj": 3,
     "pg": 2,
-    "sg": 4,
-    "sp": 1,
+    "sg": 5,
+    "sp": 3,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -589,10 +615,10 @@
    },
    {
     "nombre": "Bruno Calderon",
-    "pj": 2,
+    "pj": 3,
     "pg": 2,
-    "sg": 4,
-    "sp": 0,
+    "sg": 5,
+    "sp": 2,
     "cpj": 1,
     "cpg": 1,
     "csg": 2,
@@ -655,9 +681,9 @@
    },
    {
     "nombre": "Pablo Garcia De Pereda",
-    "pj": 1,
-    "pg": 1,
-    "sg": 2,
+    "pj": 2,
+    "pg": 2,
+    "sg": 4,
     "sp": 0,
     "cpj": 2,
     "cpg": 1,
@@ -666,9 +692,9 @@
    },
    {
     "nombre": "Juan Maria Saez",
-    "pj": 3,
-    "pg": 3,
-    "sg": 6,
+    "pj": 4,
+    "pg": 4,
+    "sg": 8,
     "sp": 1,
     "cpj": 2,
     "cpg": 2,
@@ -677,9 +703,9 @@
    },
    {
     "nombre": "Iker Aguirre",
-    "pj": 2,
-    "pg": 2,
-    "sg": 4,
+    "pj": 3,
+    "pg": 3,
+    "sg": 6,
     "sp": 0,
     "cpj": 1,
     "cpg": 1,
@@ -688,10 +714,10 @@
    },
    {
     "nombre": "Jorge Marcos",
-    "pj": 1,
+    "pj": 2,
     "pg": 1,
-    "sg": 2,
-    "sp": 0,
+    "sg": 3,
+    "sp": 2,
     "cpj": 1,
     "cpg": 1,
     "csg": 2,
@@ -699,6 +725,17 @@
    },
    {
     "nombre": "Jairo Eduardo Fernandez",
+    "pj": 1,
+    "pg": 1,
+    "sg": 2,
+    "sp": 0,
+    "cpj": 0,
+    "cpg": 0,
+    "csg": 0,
+    "csp": 0
+   },
+   {
+    "nombre": "Gorka Ayala",
     "pj": 1,
     "pg": 1,
     "sg": 2,
@@ -1432,6 +1469,15 @@
   "fuente": "https://www.bizkaiapadel.com/Home/JornadaLiga/41?fase=67&grupoId=64&jornada=1",
   "clasificacion": [
    {
+    "equipo": "PADEL ZAMUDIO W6",
+    "pj": 7,
+    "pg": 6,
+    "pp": 1,
+    "sf": 36,
+    "sc": 12,
+    "pts": 44
+   },
+   {
     "equipo": "Btc Bordado Express",
     "pj": 7,
     "pg": 5,
@@ -1450,15 +1496,6 @@
     "pts": 37
    },
    {
-    "equipo": "PADEL ZAMUDIO W6",
-    "pj": 6,
-    "pg": 5,
-    "pp": 1,
-    "sf": 30,
-    "sc": 11,
-    "pts": 36
-   },
-   {
     "equipo": "Biwak + Lobbers",
     "pj": 7,
     "pg": 4,
@@ -1469,11 +1506,11 @@
    },
    {
     "equipo": "CT BEGOÑALDE 6F",
-    "pj": 6,
+    "pj": 7,
     "pg": 3,
-    "pp": 3,
-    "sf": 18,
-    "sc": 22,
+    "pp": 4,
+    "sf": 19,
+    "sc": 28,
     "pts": 20
    },
    {
