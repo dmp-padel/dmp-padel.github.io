@@ -26,6 +26,15 @@
     "pts": 66
    },
    {
+    "equipo": "Torresolo IKEA MENDI",
+    "pj": 7,
+    "pg": 5,
+    "pp": 2,
+    "sf": 56,
+    "sc": 23,
+    "pts": 63
+   },
+   {
     "equipo": "Picamos B",
     "pj": 6,
     "pg": 4,
@@ -33,15 +42,6 @@
     "sf": 49,
     "sc": 17,
     "pts": 54
-   },
-   {
-    "equipo": "Torresolo IKEA MENDI",
-    "pj": 6,
-    "pg": 4,
-    "pp": 2,
-    "sf": 46,
-    "sc": 21,
-    "pts": 51
    },
    {
     "equipo": "CT Begoñalde - Molinillos",
@@ -54,12 +54,30 @@
    },
    {
     "equipo": "AUSARTA Pic Quinta New",
-    "pj": 6,
+    "pj": 7,
     "pg": 3,
-    "pp": 3,
-    "sf": 34,
-    "sc": 34,
+    "pp": 4,
+    "sf": 36,
+    "sc": 44,
     "pts": 38
+   },
+   {
+    "equipo": "BTC SUSHI ARTIST",
+    "pj": 7,
+    "pg": 3,
+    "pp": 4,
+    "sf": 30,
+    "sc": 48,
+    "pts": 30
+   },
+   {
+    "equipo": "Laukariz Volea",
+    "pj": 8,
+    "pg": 2,
+    "pp": 6,
+    "sf": 20,
+    "sc": 65,
+    "pts": 24
    },
    {
     "equipo": "TORRESOLO ONDIZ",
@@ -69,24 +87,6 @@
     "sf": 23,
     "sc": 54,
     "pts": 23
-   },
-   {
-    "equipo": "BTC SUSHI ARTIST",
-    "pj": 6,
-    "pg": 2,
-    "pp": 4,
-    "sf": 21,
-    "sc": 46,
-    "pts": 21
-   },
-   {
-    "equipo": "Laukariz Volea",
-    "pj": 7,
-    "pg": 2,
-    "pp": 5,
-    "sf": 18,
-    "sc": 56,
-    "pts": 21
    },
    {
     "equipo": "Getxo Pádel TZ",
@@ -911,12 +911,12 @@
   "clasificacion": [
    {
     "equipo": "RC JOLASETA CAÑEROS",
-    "pj": 6,
-    "pg": 6,
+    "pj": 7,
+    "pg": 7,
     "pp": 0,
-    "sf": 34,
-    "sc": 4,
-    "pts": 45
+    "sf": 40,
+    "sc": 6,
+    "pts": 53
    },
    {
     "equipo": "DMP Academy",
@@ -947,29 +947,29 @@
    },
    {
     "equipo": "6 ENKARTERRI PADEL KLUBA",
-    "pj": 6,
+    "pj": 7,
     "pg": 3,
-    "pp": 3,
-    "sf": 23,
-    "sc": 17,
+    "pp": 4,
+    "sf": 25,
+    "sc": 23,
     "pts": 26
    },
    {
-    "equipo": "BTC UGAO INSTALACIONES",
-    "pj": 6,
+    "equipo": "PADELZALEAK PADELKO 6M2",
+    "pj": 7,
     "pg": 2,
-    "pp": 4,
-    "sf": 11,
-    "sc": 28,
-    "pts": 11
+    "pp": 5,
+    "sf": 15,
+    "sc": 29,
+    "pts": 19
    },
    {
-    "equipo": "PADELZALEAK PADELKO 6M2",
-    "pj": 6,
-    "pg": 1,
+    "equipo": "BTC UGAO INSTALACIONES",
+    "pj": 7,
+    "pg": 2,
     "pp": 5,
-    "sf": 9,
-    "sc": 29,
+    "sf": 11,
+    "sc": 34,
     "pts": 11
    },
    {
@@ -1432,6 +1432,24 @@
   "fuente": "https://www.bizkaiapadel.com/Home/JornadaLiga/41?fase=67&grupoId=64&jornada=1",
   "clasificacion": [
    {
+    "equipo": "Btc Bordado Express",
+    "pj": 7,
+    "pg": 5,
+    "pp": 2,
+    "sf": 31,
+    "sc": 17,
+    "pts": 37
+   },
+   {
+    "equipo": "DMP Valkyrias PIC",
+    "pj": 7,
+    "pg": 5,
+    "pp": 2,
+    "sf": 30,
+    "sc": 18,
+    "pts": 37
+   },
+   {
     "equipo": "PADEL ZAMUDIO W6",
     "pj": 6,
     "pg": 5,
@@ -1450,24 +1468,6 @@
     "pts": 33
    },
    {
-    "equipo": "DMP Valkyrias PIC",
-    "pj": 6,
-    "pg": 4,
-    "pp": 2,
-    "sf": 26,
-    "sc": 15,
-    "pts": 32
-   },
-   {
-    "equipo": "Btc Bordado Express",
-    "pj": 6,
-    "pg": 4,
-    "pp": 2,
-    "sf": 25,
-    "sc": 17,
-    "pts": 29
-   },
-   {
     "equipo": "CT BEGOÑALDE 6F",
     "pj": 6,
     "pg": 3,
@@ -1475,15 +1475,6 @@
     "sf": 18,
     "sc": 22,
     "pts": 20
-   },
-   {
-    "equipo": "NESKAK ENKARTERRI PADEL KLUBA",
-    "pj": 6,
-    "pg": 2,
-    "pp": 4,
-    "sf": 17,
-    "sc": 24,
-    "pts": 19
    },
    {
     "equipo": "Laukariz x4",
@@ -1495,13 +1486,22 @@
     "pts": 19
    },
    {
-    "equipo": "SEMINARIO PADEL CLUB DERIO F6-1",
-    "pj": 6,
-    "pg": 1,
+    "equipo": "NESKAK ENKARTERRI PADEL KLUBA",
+    "pj": 7,
+    "pg": 2,
     "pp": 5,
-    "sf": 10,
+    "sf": 17,
     "sc": 30,
-    "pts": 12
+    "pts": 19
+   },
+   {
+    "equipo": "SEMINARIO PADEL CLUB DERIO F6-1",
+    "pj": 7,
+    "pg": 1,
+    "pp": 6,
+    "sf": 13,
+    "sc": 34,
+    "pts": 15
    }
   ],
   "partidos": [
@@ -1674,9 +1674,25 @@
     "rival": "SEMINARIO PADEL CLUB DERIO F6-1",
     "lugar": "Local",
     "sede": "BamVolea PIC",
-    "dmp": "",
-    "riv": "",
-    "parejas": []
+    "dmp": 5,
+    "riv": 3,
+    "parejas": [
+     {
+      "dmp": "Ainhoa Cobo - Iciar Perez",
+      "sets": "2-6 5-7",
+      "g": 0
+     },
+     {
+      "dmp": "Miren Garcia - Maider Rojo",
+      "sets": "6-5 4-6 6-3",
+      "g": 1
+     },
+     {
+      "dmp": "Itxaso Urquijo - Kirti Shantanu",
+      "sets": "6-2 6-2",
+      "g": 1
+     }
+    ]
    }
   ],
   "jugadores": [
@@ -1704,10 +1720,10 @@
    },
    {
     "nombre": "Iciar Perez",
-    "pj": 1,
+    "pj": 2,
     "pg": 1,
     "sg": 2,
-    "sp": 0,
+    "sp": 2,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -1715,10 +1731,10 @@
    },
    {
     "nombre": "Maider Rojo",
-    "pj": 2,
-    "pg": 1,
-    "sg": 2,
-    "sp": 2,
+    "pj": 3,
+    "pg": 2,
+    "sg": 4,
+    "sp": 3,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -1803,10 +1819,10 @@
    },
    {
     "nombre": "Ainhoa Cobo",
-    "pj": 2,
+    "pj": 3,
     "pg": 1,
     "sg": 3,
-    "sp": 2,
+    "sp": 4,
     "cpj": 0,
     "cpg": 0,
     "csg": 0,
@@ -1825,10 +1841,10 @@
    },
    {
     "nombre": "Miren Garcia",
-    "pj": 1,
-    "pg": 1,
-    "sg": 2,
-    "sp": 0,
+    "pj": 2,
+    "pg": 2,
+    "sg": 4,
+    "sp": 1,
     "cpj": 1,
     "cpg": 0,
     "csg": 0,
@@ -1847,9 +1863,9 @@
    },
    {
     "nombre": "Kirti Shantanu",
-    "pj": 1,
-    "pg": 0,
-    "sg": 0,
+    "pj": 2,
+    "pg": 1,
+    "sg": 2,
     "sp": 2,
     "cpj": 0,
     "cpg": 0,
@@ -1858,9 +1874,9 @@
    },
    {
     "nombre": "Itxaso Urquijo",
-    "pj": 1,
-    "pg": 0,
-    "sg": 0,
+    "pj": 2,
+    "pg": 1,
+    "sg": 2,
     "sp": 2,
     "cpj": 0,
     "cpg": 0,
