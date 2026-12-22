@@ -36,7 +36,8 @@ function outcome(p){if(!played(p))return null;var a=num(p.dmp),b=num(p.riv);retu
 function byJ(a,b){return (num(a.j)-num(b.j))||String(a.fecha).localeCompare(String(b.fecha));}
 function byDate(a,b){return String(a.p.fecha).localeCompare(String(b.p.fecha))||(num(a.p.j)-num(b.p.j));}
 function isUs(r,t){return String(r.equipo).trim().toLowerCase()===String(t.nombre).trim().toLowerCase();}
-function sortedTable(t){return t.clasificacion.slice().sort(function(a,b){return num(b.pts)-num(a.pts)||((num(b.sf)-num(b.sc))-(num(a.sf)-num(a.sc)))||num(b.pg)-num(a.pg);});}
+// Con datos de la Federación se respeta su orden (aplica sus propios desempates); solo se ordena si se editó a mano
+function sortedTable(t){if(t.fuente)return t.clasificacion.slice();return t.clasificacion.slice().sort(function(a,b){return num(b.pts)-num(a.pts)||((num(b.sf)-num(b.sc))-(num(a.sf)-num(a.sc)))||num(b.pg)-num(a.pg);});}
 function fmtDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');if(!m)return esc(s||'Fecha por definir');var d=new Date(+m[1],+m[2]-1,+m[3]);try{return d.toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});}catch(e){return esc(s);}}
 var compFilter='total';
 function pstat(p,mode){mode=mode||compFilter;var L=[num(p.pj),num(p.pg),num(p.sg),num(p.sp)],C=[num(p.cpj),num(p.cpg),num(p.csg),num(p.csp)];

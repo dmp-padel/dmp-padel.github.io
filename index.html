@@ -348,7 +348,7 @@ body:has(.ebar) .x3{bottom:84px}
    "rival": "",
    "dmp": "",
    "riv": "",
-   "texto": "¡Fin de semana perfecto! Los tres equipos del club ganaron sus partidos:\n\n🏆 DMP Academy (6ª) arrasó 8-0 en casa a Seminario Padel Club Derio M6, con las tres parejas ganadas: Borja Arrieta – David González (6-1, 6-3), Jorge Negro – Unai Caballero (6-1, 6-0) y Lander Mateos – Roberto Hernando (6-3, 6-1). Siguen terceros con 38 puntos.\n🏆 DMP (5ª), recién campeón de copa, ganó 4-8 en la pista de Torresolo Ondiz, con victorias de Iñigo Setien – Juan María Sáez (7-5, 6-4), Erik Martínez – Iker Aguirre (6-3, 6-4) y Gorka Ayala – Pablo García de Pereda (6-4, 6-0). ¡Y recuperan el liderato con 74 puntos!\n🏆 DMP Valkyrias PIC (6ª femenina) ganó 5-3 en casa a Seminario Padel Club Derio F6-1, con victorias de Miren García – Maider Rojo (6-5, 4-6, 6-3) e Itxaso Urquijo – Kirti Shantanu (6-2, 6-2). Suben a 37 puntos y siguen en la pelea por arriba.\n\n¡Enhorabuena a todos y todas!\n\nPróximo partido: domingo 27 de diciembre, 18:00 · DMP (5ª) – CT Begoñalde – Molinillos, en casa, en el BamVolea PIC.\n\nZorionak eta urte berri on! Aurrera DMP!! 💪🎾",
+   "texto": "¡Fin de semana perfecto! Los tres equipos del club ganaron sus partidos:\n\n🏆 DMP Academy (6ª) arrasó 8-0 en casa a Seminario Padel Club Derio M6, con las tres parejas ganadas: Borja Arrieta – David González (6-1, 6-3), Jorge Negro – Unai Caballero (6-1, 6-0) y Lander Mateos – Roberto Hernando (6-3, 6-1). Son segundos con 38 puntos.\n🏆 DMP (5ª), recién campeón de copa, ganó 4-8 en la pista de Torresolo Ondiz, con victorias de Iñigo Setien – Juan María Sáez (7-5, 6-4), Erik Martínez – Iker Aguirre (6-3, 6-4) y Gorka Ayala – Pablo García de Pereda (6-4, 6-0). ¡Y recuperan el liderato con 74 puntos!\n🏆 DMP Valkyrias PIC (6ª femenina) ganó 5-3 en casa a Seminario Padel Club Derio F6-1, con victorias de Miren García – Maider Rojo (6-5, 4-6, 6-3) e Itxaso Urquijo – Kirti Shantanu (6-2, 6-2). Suben a 37 puntos y siguen en la pelea por arriba.\n\n¡Enhorabuena a todos y todas!\n\nPróximo partido: domingo 27 de diciembre, 18:00 · DMP (5ª) – CT Begoñalde – Molinillos, en casa, en el BamVolea PIC.\n\nZorionak eta urte berri on! Aurrera DMP!! 💪🎾",
    "fotos": []
   },
   {
@@ -2457,7 +2457,8 @@ function outcome(p){if(!played(p))return null;var a=num(p.dmp),b=num(p.riv);retu
 function byJ(a,b){return (num(a.j)-num(b.j))||String(a.fecha).localeCompare(String(b.fecha));}
 function byDate(a,b){return String(a.p.fecha).localeCompare(String(b.p.fecha))||(num(a.p.j)-num(b.p.j));}
 function isUs(r,t){return String(r.equipo).trim().toLowerCase()===String(t.nombre).trim().toLowerCase();}
-function sortedTable(t){return t.clasificacion.slice().sort(function(a,b){return num(b.pts)-num(a.pts)||((num(b.sf)-num(b.sc))-(num(a.sf)-num(a.sc)))||num(b.pg)-num(a.pg);});}
+// Con datos de la Federación se respeta su orden (aplica sus propios desempates); solo se ordena si se editó a mano
+function sortedTable(t){if(t.fuente)return t.clasificacion.slice();return t.clasificacion.slice().sort(function(a,b){return num(b.pts)-num(a.pts)||((num(b.sf)-num(b.sc))-(num(a.sf)-num(a.sc)))||num(b.pg)-num(a.pg);});}
 function fmtDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');if(!m)return esc(s||'Fecha por definir');var d=new Date(+m[1],+m[2]-1,+m[3]);try{return d.toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});}catch(e){return esc(s);}}
 var compFilter='total';
 function pstat(p,mode){mode=mode||compFilter;var L=[num(p.pj),num(p.pg),num(p.sg),num(p.sp)],C=[num(p.cpj),num(p.cpg),num(p.csg),num(p.csp)];

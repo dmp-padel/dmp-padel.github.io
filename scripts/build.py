@@ -89,7 +89,7 @@ def construir_juego(datos, logo):
     for e in datos["equipos"]:
         jug = [j for j in e["jugadores"] if j.get("pj", 0) + j.get("cpj", 0) > 0]
         jug.sort(key=lambda j: (-(j.get("pj", 0) + j.get("cpj", 0)), j["nombre"]))
-        tabla = sorted(e["clasificacion"], key=lambda r: (-r["pts"], -(r["sf"] - r["sc"])))
+        tabla = list(e["clasificacion"])  # orden oficial de la Federación
         n = len(tabla)
         rivales = []
         for i, r in enumerate(tabla):
