@@ -35,6 +35,7 @@ se queda con los últimos datos buenos; no se borra nada.
 | Noticias | `data/noticias.json` (las fotos van en `fotos/`) |
 | Nombre del club, sede, temporada | `data/club.json` |
 | Equipos que se siguen (nueva temporada, cambio de grupo…) | `data/config.json` |
+| Juego del tercer tiempo (bar y hamburguesería) | `bar.html` (se edita directamente) |
 | Diseño y asistente X3 | `src/app.css`, `src/app.js` |
 
 Después de cambiar algo a mano, lanza el workflow (paso 5) o ejecuta en local:

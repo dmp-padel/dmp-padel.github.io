@@ -93,7 +93,7 @@ function render(){
 function header(D,v){
   var items=[['inicio','Inicio'],['noticias','Noticias']].concat(D.equipos.map(function(t){return [t.id,t.corto||t.nombre];}),[['plantilla','Plantilla'],['ranking','Ranking']]);
   return '<header class="top"><div class="tbar"><span class="visits" title="Visitas a la web"'+(VISITS==null?' hidden':'')+'><i class="vdot"></i><b>'+(VISITS==null?'':VISITS.toLocaleString('es-ES'))+'</b> visitas</span></div><div class="top-in"><a class="brand" href="#inicio"><img src="'+LOGO+'" alt="Logo DMP"><span><b>'+esc(D.club)+'</b><small>'+esc(D.sede)+'</small></span></a><nav class="nav">'+
-    items.map(function(it){return '<a href="#'+it[0]+'" class="'+(v===it[0]?'on':'')+'">'+esc(it[1])+'</a>';}).join('')+'<a href="juego.html" class="game">🎾 Juego</a></nav></div></header>';
+    items.map(function(it){return '<a href="#'+it[0]+'" class="'+(v===it[0]?'on':'')+'">'+esc(it[1])+'</a>';}).join('')+'<a href="juego.html" class="game">🎾 Juego</a><a href="bar.html" class="game">🍻 Tercer tiempo</a></nav></div></header>';
 }
 function igUrl(D){return D.instagram?'https://www.instagram.com/'+String(D.instagram).replace(/^@/,'')+'/':'';}
 var IG_ICON='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
@@ -397,7 +397,7 @@ function answer(raw){
   if(/jugador|mejor|ranking|top|quien|crack|estadistic|porcentaje/.test(q)){
     var md=/copa|kopa/.test(q)?'copa':/liga/.test(q)?'liga':'total';var all=(t?t.jugadores.map(function(p){var s=pstat(p,md);s.team=t;return s;}).sort(rankSort):allPlayers(DATA,md)).filter(function(p){return p.pj>0;}).slice(0,5);
     return all.length?'Top '+(t?esc(t.nombre):'del club')+' por % de victorias ('+(md==='total'?'liga + copa':md)+'):<br>'+all.map(function(p,i){return (i+1)+'. '+esc(p.nombre)+' — '+p.pct+'% ('+p.pg+'/'+p.pj+')';}).join('<br>')+go(t?t.id:'ranking',t?'jugadores':'',t?'Ver jugadores':'Ver ranking'):'Todavía no hay estadísticas de jugadores.';}
-  if(/juego|jugar|videojuego|partida/.test(q)&&!/juegan|jugamos|juega\b/.test(q))return '¡Tenemos juego propio! 🎾 Elige tu equipo y tu pareja con jugadores reales del DMP y enfréntate a los rivales de la liga: <a class="x3-go" href="juego.html">Jugar ahora →</a>';
+  if(/juego|jugar|videojuego|partida/.test(q)&&!/juegan|jugamos|juega\b/.test(q))return '¡Tenemos juego propio! 🎾 Elige tu equipo y tu pareja con jugadores reales del DMP y enfréntate a los rivales de la liga: <a class="x3-go" href="juego.html">Jugar ahora →</a> Y para después del partido, el del bar y la hamburguesería: <a class="x3-go" href="bar.html">El tercer tiempo →</a>';
   if(/instagram|insta\b|redes/.test(q))return igUrl(DATA)?'Estamos en Instagram como <b>@'+esc(String(DATA.instagram).replace(/^@/,''))+'</b>: <a class="x3-go" href="'+igUrl(DATA)+'" target="_blank" rel="noopener">Abrir Instagram ↗</a>':'Todavía no tengo el Instagram del club.';
   if(/plantilla|convocad|quienes juegan|jugadores de|jugadoras de|quien juega/.test(q)&&!/mejor|ranking|top/.test(q)){
     return teams.map(function(x){var n=x.jugadores.filter(function(p){return pstat(p,'total').pj>0;}).length;return '<b>'+esc(x.nombre)+'</b>: '+n+' jugador'+(/femen/i.test(x.categoria)?'as':'es')+' han jugado esta temporada.';}).join('<br>')+go('plantilla','','Ver plantilla');}
