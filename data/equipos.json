@@ -9,12 +9,21 @@
   "clasificacion": [
    {
     "equipo": "DMP",
-    "pj": 7,
-    "pg": 7,
+    "pj": 8,
+    "pg": 8,
     "pp": 0,
-    "sf": 64,
+    "sf": 74,
     "sc": 14,
-    "pts": 74
+    "pts": 86
+   },
+   {
+    "equipo": "Torresolo IKEA MENDI",
+    "pj": 8,
+    "pg": 6,
+    "pp": 2,
+    "sf": 64,
+    "sc": 25,
+    "pts": 73
    },
    {
     "equipo": "PadelBai ColónMetal",
@@ -27,29 +36,20 @@
    },
    {
     "equipo": "Picamos B",
-    "pj": 7,
+    "pj": 8,
     "pg": 5,
-    "pp": 2,
-    "sf": 57,
-    "sc": 20,
-    "pts": 63
-   },
-   {
-    "equipo": "Torresolo IKEA MENDI",
-    "pj": 7,
-    "pg": 5,
-    "pp": 2,
-    "sf": 56,
-    "sc": 23,
-    "pts": 63
+    "pp": 3,
+    "sf": 59,
+    "sc": 28,
+    "pts": 65
    },
    {
     "equipo": "CT Begoñalde - Molinillos",
-    "pj": 7,
+    "pj": 8,
     "pg": 4,
-    "pp": 3,
+    "pp": 4,
     "sf": 39,
-    "sc": 37,
+    "sc": 47,
     "pts": 46
    },
    {
@@ -365,14 +365,40 @@
     "rival": "CT Begoñalde - Molinillos",
     "lugar": "Local",
     "sede": "BamVolea PIC",
-    "dmp": "",
-    "riv": "",
-    "parejas": []
+    "dmp": 12,
+    "riv": 0,
+    "parejas": [
+     {
+      "dmp": "Andoni Iñiguez - Iñigo Setien",
+      "sets": "6-4 6-3",
+      "g": 1
+     },
+     {
+      "dmp": "Juan Maria Saez - Mikel Arizaga",
+      "sets": "7-6 6-1",
+      "g": 1
+     },
+     {
+      "dmp": "Kepa Diaz - Erik Martinez",
+      "sets": "6-2 6-1",
+      "g": 1
+     },
+     {
+      "dmp": "Mikel Osorio - Jonatan Jimenez",
+      "sets": "6-4 7-5",
+      "g": 1
+     },
+     {
+      "dmp": "Eñaut Beobide - Roberto Blanco",
+      "sets": "6-1 6-1",
+      "g": 1
+     }
+    ]
    },
    {
     "j": 9,
     "fecha": "2027-01-10",
-    "hora": "15:30",
+    "hora": "16:30",
     "rival": "Picamos B",
     "lugar": "Visitante",
     "sede": "BamVolea PIC",
@@ -494,9 +520,9 @@
    },
    {
     "nombre": "Iñigo Setien",
-    "pj": 4,
-    "pg": 4,
-    "sg": 8,
+    "pj": 5,
+    "pg": 5,
+    "sg": 10,
     "sp": 0,
     "cpj": 4,
     "cpg": 4,
@@ -505,9 +531,9 @@
    },
    {
     "nombre": "Erik Martinez",
-    "pj": 6,
-    "pg": 6,
-    "sg": 12,
+    "pj": 7,
+    "pg": 7,
+    "sg": 14,
     "sp": 1,
     "cpj": 5,
     "cpg": 5,
@@ -516,9 +542,9 @@
    },
    {
     "nombre": "Roberto Blanco",
-    "pj": 3,
-    "pg": 3,
-    "sg": 6,
+    "pj": 4,
+    "pg": 4,
+    "sg": 8,
     "sp": 1,
     "cpj": 5,
     "cpg": 5,
@@ -527,9 +553,9 @@
    },
    {
     "nombre": "Mikel Arizaga",
-    "pj": 2,
-    "pg": 1,
-    "sg": 3,
+    "pj": 3,
+    "pg": 2,
+    "sg": 5,
     "sp": 3,
     "cpj": 3,
     "cpg": 3,
@@ -549,9 +575,9 @@
    },
    {
     "nombre": "Mikel Osorio",
-    "pj": 6,
-    "pg": 5,
-    "sg": 11,
+    "pj": 7,
+    "pg": 6,
+    "sg": 13,
     "sp": 3,
     "cpj": 3,
     "cpg": 3,
@@ -582,9 +608,9 @@
    },
    {
     "nombre": "Jonatan Jimenez",
-    "pj": 3,
-    "pg": 2,
-    "sg": 5,
+    "pj": 4,
+    "pg": 3,
+    "sg": 7,
     "sp": 3,
     "cpj": 0,
     "cpg": 0,
@@ -593,9 +619,9 @@
    },
    {
     "nombre": "Andoni Iñiguez",
-    "pj": 3,
-    "pg": 3,
-    "sg": 6,
+    "pj": 4,
+    "pg": 4,
+    "sg": 8,
     "sp": 0,
     "cpj": 5,
     "cpg": 5,
@@ -604,9 +630,9 @@
    },
    {
     "nombre": "Kepa Diaz",
-    "pj": 2,
-    "pg": 2,
-    "sg": 4,
+    "pj": 3,
+    "pg": 3,
+    "sg": 6,
     "sp": 0,
     "cpj": 0,
     "cpg": 0,
@@ -626,9 +652,9 @@
    },
    {
     "nombre": "Eñaut Beobide",
-    "pj": 2,
-    "pg": 2,
-    "sg": 4,
+    "pj": 3,
+    "pg": 3,
+    "sg": 6,
     "sp": 0,
     "cpj": 1,
     "cpg": 0,
@@ -692,9 +718,9 @@
    },
    {
     "nombre": "Juan Maria Saez",
-    "pj": 4,
-    "pg": 4,
-    "sg": 8,
+    "pj": 5,
+    "pg": 5,
+    "sg": 10,
     "sp": 1,
     "cpj": 2,
     "cpg": 2,
